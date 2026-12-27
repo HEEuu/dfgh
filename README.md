@@ -1,13 +1,25 @@
-# Day #73
+# Gameboy Tetris Clone | 게임보이 테트리스 클론
 
-### Gameboy Tetris Clone
-In this tutorial ([Open in Youtube](https://youtu.be/oNjkDTOj-n8)), we'll explore the process of recreating the iconic Tetris experience right in your browser. From designing the layout with HTML to styling it with CSS for that retro vibe, to implementing the game logic with JavaScript, every step is covered to help you understand the magic behind this timeless game.
+## 한국어
+HTML, CSS, JavaScript로 만든 게임보이 스타일의 브라우저 테트리스입니다.
+AsmrProg의 튜토리얼을 바탕으로 하며, 이 저장소에서 개선해 나갈 예정입니다.
 
-Join us as we delve into the code, unraveling the secrets of game mechanics and user interactions. Whether you're a seasoned developer looking to brush up on your skills or a Tetris enthusiast eager to relive the thrill of stacking blocks, this tutorial has something for everyone.
+### 개선 계획
+- 모바일 터치 조작 지원
+- 반응형 레이아웃과 접근성 개선
+- 한국어 안내 추가
 
-So grab your virtual Gameboy and let's embark on this coding adventure together! Don't forget to like, subscribe, and hit the bell icon for more exciting content. Happy coding and happy gaming! 🚀🎮
+## English
+A Game Boy style Tetris game for the browser, built with HTML, CSS and JavaScript.
+It is based on a tutorial by AsmrProg, and I plan to improve it in this repository.
 
-# Screenshot
-Here we have project screenshot :
+### Planned improvements
+- Touch controls for mobile
+- Better responsive layout and accessibility
+- Korean language guide
 
-![screenshot-1](screenshot.jpg)
+## Screenshot | 스크린샷
+![screenshot](screenshot.jpg)
+
+## Credits | 출처
+Original tutorial by AsmrProg: https://youtu.be/oNjkDTOj-n8
